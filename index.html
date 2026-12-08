@@ -1,1278 +1,274 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr-CH">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DYMATEC | Chauffage, Sanitaire & Ventilation</title>
-<meta name="description" content="Dymatec — entreprise de chauffage, sanitaire et ventilation en Suisse. Installation, rénovation et dépannage 24h/24, 7j/7. Devis gratuit et sans engagement.">
-<link rel="icon" type="image/png" href="images/dymatec-logo2.png">
-<meta property="og:title" content="DYMATEC | Chauffage, Sanitaire & Ventilation">
-<meta property="og:description" content="Installation, rénovation et dépannage en chauffage, sanitaire et ventilation. Devis gratuit, intervention rapide, toute la Suisse.">
-<meta property="og:image" content="images/dymatec-logo2.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chauffage, sanitaire et ventilation en Suisse | Dymatec Sàrl</title>
+<meta name="description" content="Dymatec Sàrl : projets neufs et rénovation en chauffage, sanitaire et ventilation dans toute la Suisse. Entretien et dépannage. Devis gratuit et sans engagement.">
+<link rel="canonical" href="https://dymatec.ch/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0a2540">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/favicon.png">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CH">
+<meta property="og:site_name" content="Dymatec Sàrl">
+<meta property="og:title" content="Dymatec Sàrl | Chauffage, sanitaire et ventilation">
+<meta property="og:description" content="Projets neufs et rénovation en chauffage, sanitaire et ventilation. Devis gratuit, toute la Suisse.">
+<meta property="og:url" content="https://dymatec.ch/">
+<meta property="og:image" content="https://dymatec.ch/images/og-dymatec.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-
-  :root{
-    --blue-deep:   #0B2A4A;
-    --blue-mid:    #123863;
-    --blue-line:   rgba(255,255,255,0.14);
-    --red:         #D62828;
-    --red-dark:    #B21E1E;
-    --white:       #FFFFFF;
-    --off-white:   #F3F5F7;
-    --ink:         #12202E;
-    --ink-soft:    #4C5A67;
-    --border:      #D8DEE4;
-
-    --font-display: 'Archivo', sans-serif;
-    --font-body: 'Inter', sans-serif;
-
-    --gap: 1px; /* used for hairline grid seams */
-  }
-
-  *{ box-sizing:border-box; margin:0; padding:0; }
-  html{ scroll-behavior:smooth; }
-  body{
-    font-family:var(--font-body);
-    color:var(--ink);
-    background:var(--white);
-    line-height:1.55;
-    -webkit-font-smoothing:antialiased;
-  }
-  img{ max-width:100%; display:block; }
-  a{ color:inherit; text-decoration:none; }
-  ul{ list-style:none; }
-  section{ position:relative; }
-  .container{
-    max-width:1180px;
-    margin:0 auto;
-    padding:0 32px;
-  }
-  h1,h2,h3,h4{
-    font-family:var(--font-display);
-    font-weight:800;
-    letter-spacing:-0.01em;
-    line-height:1.08;
-  }
-  .eyebrow{
-    font-family:var(--font-display);
-    font-weight:700;
-    font-size:12.5px;
-    letter-spacing:0.16em;
-    text-transform:uppercase;
-  }
-  :focus-visible{
-    outline:3px solid var(--red);
-    outline-offset:2px;
-  }
-
-  /* ---------- Buttons ---------- */
-  .btn{
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    gap:10px;
-    font-family:var(--font-display);
-    font-weight:700;
-    font-size:14.5px;
-    letter-spacing:0.02em;
-    text-transform:uppercase;
-    padding:16px 30px;
-    border:2px solid transparent;
-    border-radius:0;
-    cursor:pointer;
-    transition:background .15s ease, color .15s ease, border-color .15s ease, transform .1s ease;
-    white-space:nowrap;
-  }
-  .btn:active{ transform:translateY(1px); }
-  .btn-red{
-    background:var(--red);
-    color:var(--white);
-    border-color:var(--red);
-  }
-  .btn-red:hover{ background:var(--red-dark); border-color:var(--red-dark); }
-  .btn-outline-white{
-    background:transparent;
-    color:var(--white);
-    border-color:rgba(255,255,255,0.55);
-  }
-  .btn-outline-white:hover{ border-color:var(--white); background:rgba(255,255,255,0.08); }
-  .btn-outline-blue{
-    background:transparent;
-    color:var(--blue-deep);
-    border-color:var(--blue-deep);
-  }
-  .btn-outline-blue:hover{ background:var(--blue-deep); color:var(--white); }
-  .btn-white{
-    background:var(--white);
-    color:var(--red);
-    border-color:var(--white);
-  }
-  .btn-white:hover{ background:#ffe9e9; }
-  .btn-block{ width:100%; }
-
-  /* ---------- Header ---------- */
-  header{
-    position:sticky;
-    top:0;
-    z-index:100;
-    background:var(--white);
-    border-bottom:3px solid var(--blue-deep);
-  }
-  .header-inner{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    height:84px;
-  }
-  .logo{
-    display:flex;
-    align-items:center;
-    gap:12px;
-    font-family:var(--font-display);
-    font-weight:900;
-    font-size:24px;
-    letter-spacing:-0.02em;
-    color:var(--blue-deep);
-    flex-shrink:0;
-    min-width:0;
-  }
-  .logo-mark{
-    width:38px;
-    height:38px;
-    background:var(--blue-deep);
-    position:relative;
-    flex:none;
-  }
-  .logo-mark::before,
-  .logo-mark::after{
-    content:"";
-    position:absolute;
-    background:var(--red);
-  }
-  .logo-mark::before{ width:38px; height:8px; bottom:0; left:0; }
-  .logo-mark::after{ width:8px; height:38px; top:0; right:0; }
-  .logo-img{
-    height:56px;
-    width:auto;
-    display:block;
-    flex-shrink:0;
-  }
-  .logo small{
-    display:block;
-    font-family:var(--font-body);
-    font-weight:600;
-    font-size:10px;
-    letter-spacing:0.14em;
-    text-transform:uppercase;
-    color:var(--ink-soft);
-  }
-
-  nav.main-nav{
-    display:flex;
-    align-items:center;
-    gap:34px;
-  }
-  nav.main-nav a{
-    font-family:var(--font-display);
-    font-weight:700;
-    font-size:14px;
-    letter-spacing:0.01em;
-    color:var(--ink);
-    padding:6px 2px;
-    border-bottom:2px solid transparent;
-    transition:border-color .15s ease, color .15s ease;
-  }
-  nav.main-nav a:hover{ color:var(--blue-deep); border-color:var(--red); }
-
-  .header-actions{
-    display:flex;
-    align-items:center;
-    gap:18px;
-  }
-  .header-phone{
-    display:flex;
-    flex-direction:column;
-    align-items:flex-end;
-    font-family:var(--font-display);
-    font-weight:800;
-    font-size:16px;
-    color:var(--blue-deep);
-    line-height:1.2;
-  }
-  .header-phone span{
-    font-family:var(--font-body);
-    font-weight:600;
-    font-size:10.5px;
-    letter-spacing:0.1em;
-    text-transform:uppercase;
-    color:var(--ink-soft);
-  }
-
-  .nav-toggle{
-    display:none;
-    background:none;
-    border:2px solid var(--blue-deep);
-    width:44px;
-    height:44px;
-    align-items:center;
-    justify-content:center;
-    cursor:pointer;
-  }
-  .nav-toggle span,
-  .nav-toggle span::before,
-  .nav-toggle span::after{
-    content:"";
-    display:block;
-    width:20px;
-    height:2px;
-    background:var(--blue-deep);
-    position:relative;
-    transition:.2s;
-  }
-  .nav-toggle span::before{ position:absolute; top:-7px; }
-  .nav-toggle span::after{ position:absolute; top:7px; }
-
-  /* ---------- Hero ---------- */
-  .hero{
-    background:var(--blue-deep);
-    color:var(--white);
-    padding:96px 0 0;
-    overflow:hidden;
-    position:relative;
-  }
-  .hero::before{
-    content:"";
-    position:absolute;
-    inset:0;
-    background-image:
-      linear-gradient(var(--blue-line) 1px, transparent 1px),
-      linear-gradient(90deg, var(--blue-line) 1px, transparent 1px);
-    background-size:56px 56px;
-    opacity:.5;
-    pointer-events:none;
-  }
-  .hero-inner{
-    position:relative;
-    z-index:1;
-    max-width:760px;
-  }
-  .hero .eyebrow{
-    color:#FF8A80;
-    margin-bottom:18px;
-    display:flex;
-    align-items:center;
-    gap:10px;
-  }
-  .hero .eyebrow::before{
-    content:"";
-    width:22px;
-    height:3px;
-    background:var(--red);
-    display:inline-block;
-  }
-  .hero h1{
-    font-size:clamp(36px, 5.4vw, 58px);
-    color:var(--white);
-    margin-bottom:22px;
-  }
-  .hero h1 em{
-    font-style:normal;
-    color:#FF8A80;
-  }
-  .hero p.lead{
-    font-size:17.5px;
-    color:rgba(255,255,255,0.82);
-    max-width:560px;
-    margin-bottom:36px;
-  }
-  .hero-ctas{
-    display:flex;
-    gap:16px;
-    flex-wrap:wrap;
-    margin-bottom:64px;
-  }
-  .hero-stats{
-    position:relative;
-    z-index:1;
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    border-top:1px solid var(--blue-line);
-  }
-  .hero-stats div{
-    padding:26px 28px;
-    border-right:1px solid var(--blue-line);
-  }
-  .hero-stats div:last-child{ border-right:none; }
-  .hero-stats strong{
-    display:block;
-    font-family:var(--font-display);
-    font-size:30px;
-    font-weight:900;
-    color:var(--white);
-  }
-  .hero-stats span{
-    display:block;
-    margin-top:4px;
-    font-size:12.5px;
-    color:rgba(255,255,255,0.65);
-    letter-spacing:0.03em;
-  }
-
-  /* ---------- Section heading ---------- */
-  .section-head{
-    display:flex;
-    justify-content:space-between;
-    align-items:flex-end;
-    gap:24px;
-    margin-bottom:48px;
-    flex-wrap:wrap;
-  }
-  .section-head .eyebrow{ color:var(--red); margin-bottom:12px; display:block; }
-  .section-head h2{
-    font-size:clamp(26px,3.4vw,36px);
-    color:var(--blue-deep);
-  }
-  .section-head p{
-    max-width:420px;
-    color:var(--ink-soft);
-    font-size:15px;
-  }
-
-  /* ---------- Services ---------- */
-  .services{ padding:104px 0; background:var(--white); }
-  .service-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    border-top:1px solid var(--border);
-    border-left:1px solid var(--border);
-  }
-  .service-card{
-    border-right:1px solid var(--border);
-    border-bottom:1px solid var(--border);
-    padding:38px 32px;
-    position:relative;
-    transition:background .15s ease;
-  }
-  .service-card:hover{ background:var(--off-white); }
-  .service-card::before{
-    content:"";
-    position:absolute;
-    top:0; left:0;
-    width:100%;
-    height:4px;
-    background:var(--blue-deep);
-    transform:scaleX(0);
-    transform-origin:left;
-    transition:transform .2s ease;
-  }
-  .service-card:hover::before{ transform:scaleX(1); }
-  .service-num{
-    font-family:var(--font-display);
-    font-weight:800;
-    font-size:12.5px;
-    color:var(--red);
-    letter-spacing:0.08em;
-    margin-bottom:22px;
-    display:block;
-  }
-  .service-icon{
-    width:52px;
-    height:52px;
-    margin-bottom:24px;
-    color:var(--blue-deep);
-  }
-  .service-card h3{
-    font-size:20px;
-    color:var(--blue-deep);
-    margin-bottom:12px;
-  }
-  .service-card p{
-    color:var(--ink-soft);
-    font-size:14.5px;
-    margin-bottom:20px;
-  }
-  .service-list{
-    display:flex;
-    flex-direction:column;
-    gap:8px;
-    margin-bottom:22px;
-  }
-  .service-list li{
-    font-size:13.5px;
-    color:var(--ink);
-    display:flex;
-    gap:9px;
-    align-items:flex-start;
-  }
-  .service-list li::before{
-    content:"";
-    width:6px;
-    height:6px;
-    background:var(--red);
-    margin-top:6px;
-    flex:none;
-  }
-  .service-link{
-    font-family:var(--font-display);
-    font-weight:700;
-    font-size:13px;
-    text-transform:uppercase;
-    letter-spacing:0.03em;
-    color:var(--blue-deep);
-    border-bottom:2px solid var(--red);
-    padding-bottom:2px;
-  }
-
-  /* ---------- Urgence / Dépannage 24/7 ---------- */
-  .urgence{
-    background:var(--red);
-    color:var(--white);
-    padding:0;
-  }
-  .urgence-inner{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:32px;
-    padding:56px 0;
-    flex-wrap:wrap;
-  }
-  .urgence-text{ max-width:600px; }
-  .urgence .eyebrow{
-    color:rgba(255,255,255,0.85);
-    margin-bottom:14px;
-    display:flex;
-    align-items:center;
-    gap:10px;
-  }
-  .urgence-badge{
-    display:inline-flex;
-    align-items:center;
-    gap:8px;
-    background:var(--white);
-    color:var(--red);
-    font-family:var(--font-display);
-    font-weight:900;
-    font-size:12.5px;
-    letter-spacing:0.08em;
-    padding:6px 12px;
-  }
-  .urgence h2{
-    font-size:clamp(24px,3.2vw,32px);
-    color:var(--white);
-    margin-bottom:10px;
-  }
-  .urgence p{
-    color:rgba(255,255,255,0.9);
-    font-size:15px;
-  }
-  .urgence-cta{
-    display:flex;
-    flex-direction:column;
-    align-items:flex-start;
-    gap:10px;
-  }
-  .urgence-cta .btn-white{
-    font-size:17px;
-    padding:18px 34px;
-  }
-  .urgence-cta small{
-    font-size:12px;
-    color:rgba(255,255,255,0.8);
-    letter-spacing:0.03em;
-  }
-
-  /* ---------- Réalisations ---------- */
-  .realisations{ padding:104px 0; background:var(--off-white); }
-
-  .gallery-slider{
-    position:relative;
-    overflow:hidden;
-  }
-  .gallery-track{
-    display:flex;
-    gap:8px;
-    overflow-x:auto;
-    scroll-behavior:smooth;
-    scroll-snap-type:x mandatory;
-    -webkit-overflow-scrolling:touch;
-    scrollbar-width:none;
-  }
-  .gallery-track::-webkit-scrollbar{ display:none; }
-  .gallery-track .gallery-item{
-    flex:0 0 calc((100% - 16px) / 3);
-    scroll-snap-align:start;
-  }
-  .gallery-item{
-    background:var(--white);
-    aspect-ratio:4/3;
-    position:relative;
-    overflow:hidden;
-  }
-  .gallery-item img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-  }
-  .slider-btn{
-    position:absolute;
-    top:50%;
-    transform:translateY(-50%);
-    width:44px;
-    height:44px;
-    border:1px solid var(--blue-deep);
-    background:var(--white);
-    color:var(--blue-deep);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    cursor:pointer;
-    font-size:18px;
-    z-index:5;
-    transition:background .15s ease, color .15s ease;
-  }
-  .slider-btn:hover{ background:var(--blue-deep); color:var(--white); }
-  .slider-btn.prev{ left:12px; }
-  .slider-btn.next{ right:12px; }
-  @media (max-width:960px){
-    .gallery-track .gallery-item{ flex:0 0 calc((100% - 8px) / 2); }
-  }
-  @media (max-width:640px){
-    .gallery-track .gallery-item{ flex:0 0 100%; }
-  }
-  .gallery-placeholder{
-    width:100%;
-    height:100%;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    gap:10px;
-    background:
-      repeating-linear-gradient(45deg, #EDEFF2, #EDEFF2 10px, #E4E7EB 10px, #E4E7EB 20px);
-    border:2px dashed #AEB8C2;
-    color:#7C8895;
-    text-align:center;
-    padding:20px;
-  }
-  .gallery-placeholder .plus{
-    width:38px;
-    height:38px;
-    border:2px solid #7C8895;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-family:var(--font-display);
-    font-size:22px;
-    font-weight:800;
-  }
-  .gallery-placeholder span{
-    font-family:var(--font-display);
-    font-weight:700;
-    font-size:12px;
-    letter-spacing:0.04em;
-    text-transform:uppercase;
-  }
-  .gallery-caption{
-    position:absolute;
-    left:0; right:0; bottom:0;
-    background:linear-gradient(0deg, rgba(11,42,74,0.88), transparent);
-    color:var(--white);
-    padding:16px 16px 12px;
-    font-family:var(--font-display);
-    font-weight:700;
-    font-size:13.5px;
-    letter-spacing:0.01em;
-    opacity:0;
-    transform:translateY(6px);
-    transition:opacity .2s ease, transform .2s ease;
-  }
-  .gallery-item:hover .gallery-caption{ opacity:1; transform:translateY(0); }
-
-  /* ---------- Pourquoi nous ---------- */
-  .pourquoi{ padding:100px 0; background:var(--white); }
-  .pourquoi-grid{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    border-top:1px solid var(--border);
-    border-left:1px solid var(--border);
-  }
-  .pourquoi-item{
-    border-right:1px solid var(--border);
-    border-bottom:1px solid var(--border);
-    padding:30px 26px;
-  }
-  .pourquoi-item strong{
-    display:block;
-    font-family:var(--font-display);
-    font-weight:800;
-    font-size:16px;
-    color:var(--blue-deep);
-    margin-bottom:8px;
-  }
-  .pourquoi-item p{
-    font-size:13.5px;
-    color:var(--ink-soft);
-  }
-  .pourquoi-item .num{
-    color:var(--red);
-    font-family:var(--font-display);
-    font-weight:900;
-    font-size:12px;
-    letter-spacing:0.08em;
-    display:block;
-    margin-bottom:16px;
-  }
-
-  /* ---------- Devis / Contact ---------- */
-  .devis{
-    background:var(--blue-deep);
-    color:var(--white);
-    padding:104px 0;
-    position:relative;
-    overflow:hidden;
-  }
-  .devis::before{
-    content:"";
-    position:absolute;
-    inset:0;
-    background-image:
-      linear-gradient(var(--blue-line) 1px, transparent 1px),
-      linear-gradient(90deg, var(--blue-line) 1px, transparent 1px);
-    background-size:56px 56px;
-    opacity:.4;
-  }
-  .devis-inner{
-    position:relative;
-    z-index:1;
-    display:grid;
-    grid-template-columns:1fr 1.15fr;
-    gap:64px;
-  }
-  .devis-info .eyebrow{ color:#FF8A80; margin-bottom:16px; display:block; }
-  .devis-info h2{
-    font-size:clamp(26px,3.4vw,34px);
-    color:var(--white);
-    margin-bottom:18px;
-  }
-  .devis-info p{
-    color:rgba(255,255,255,0.78);
-    font-size:15px;
-    margin-bottom:32px;
-  }
-  .devis-contact-line{
-    display:flex;
-    align-items:center;
-    gap:14px;
-    padding:16px 0;
-    border-top:1px solid var(--blue-line);
-  }
-  .devis-contact-line:last-child{ border-bottom:1px solid var(--blue-line); }
-  .devis-contact-line .icon{
-    width:20px; height:20px; flex:none; color:var(--red);
-  }
-  .devis-contact-line div strong{
-    display:block;
-    font-family:var(--font-display);
-    font-size:14.5px;
-    font-weight:700;
-  }
-  .devis-contact-line div span{
-    font-size:12.5px;
-    color:rgba(255,255,255,0.65);
-  }
-
-  .devis-form{
-    background:var(--white);
-    padding:40px;
-  }
-  .devis-form h3{
-    color:var(--blue-deep);
-    font-size:20px;
-    margin-bottom:6px;
-  }
-  .devis-form > p{
-    color:var(--ink-soft);
-    font-size:13.5px;
-    margin-bottom:26px;
-  }
-  .form-row{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:16px;
-    margin-bottom:16px;
-  }
-  .form-field{ margin-bottom:16px; }
-  .form-field label{
-    display:block;
-    font-family:var(--font-display);
-    font-weight:700;
-    font-size:11.5px;
-    letter-spacing:0.05em;
-    text-transform:uppercase;
-    color:var(--blue-deep);
-    margin-bottom:7px;
-  }
-  .form-field input,
-  .form-field select,
-  .form-field textarea{
-    width:100%;
-    border:1.5px solid var(--border);
-    background:var(--off-white);
-    padding:12px 14px;
-    font-family:var(--font-body);
-    font-size:14px;
-    color:var(--ink);
-    border-radius:0;
-  }
-  .form-field input:focus,
-  .form-field select:focus,
-  .form-field textarea:focus{
-    outline:none;
-    border-color:var(--blue-deep);
-    background:var(--white);
-  }
-  .form-field textarea{ resize:vertical; min-height:90px; }
-  .form-note{
-    font-size:12px;
-    color:var(--ink-soft);
-    margin-top:14px;
-  }
-  .form-success{
-    display:none;
-    border:1.5px solid var(--blue-deep);
-    background:var(--off-white);
-    padding:18px;
-    margin-top:16px;
-    font-size:13.5px;
-    color:var(--blue-deep);
-    font-weight:600;
-  }
-  .form-success.show{ display:block; }
-
-  /* ---------- Footer ---------- */
-  footer{
-    background:#081E36;
-    color:rgba(255,255,255,0.75);
-    padding:64px 0 0;
-  }
-  .footer-grid{
-    display:grid;
-    grid-template-columns:1.4fr 1fr 1fr 1fr;
-    gap:40px;
-    padding-bottom:48px;
-    border-bottom:1px solid var(--blue-line);
-  }
-  .footer-logo{
-    display:flex;
-    align-items:center;
-    gap:10px;
-    font-family:var(--font-display);
-    font-weight:900;
-    font-size:20px;
-    color:var(--white);
-    margin-bottom:14px;
-  }
-  .footer-logo .logo-mark{ width:30px; height:30px; }
-  .footer-logo .logo-mark::before{ width:30px; height:6px; }
-  .footer-logo .logo-mark::after{ width:6px; height:30px; }
-  .footer-logo-img{
-    height:52px;
-    width:auto;
-    display:block;
-    background:var(--white);
-    padding:6px 10px;
-    border-radius:6px;
-  }
-  .footer-col p{ font-size:13.5px; line-height:1.7; }
-  .footer-col h4{
-    font-family:var(--font-display);
-    font-size:13px;
-    letter-spacing:0.06em;
-    text-transform:uppercase;
-    color:var(--white);
-    margin-bottom:18px;
-  }
-  .footer-col ul{ display:flex; flex-direction:column; gap:11px; }
-  .footer-col a{ font-size:13.5px; transition:color .15s ease; }
-  .footer-col a:hover{ color:var(--red); }
-  .footer-bottom{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:22px 0;
-    font-size:12px;
-    color:rgba(255,255,255,0.5);
-    flex-wrap:wrap;
-    gap:10px;
-  }
-  .footer-bottom .tag{
-    color:var(--red);
-    font-weight:700;
-  }
-
-  /* ---------- Responsive ---------- */
-  @media (max-width:960px){
-    nav.main-nav{ display:none; }
-    .header-phone{ display:none; }
-    .nav-toggle{ display:flex; }
-    .service-grid{ grid-template-columns:1fr 1fr; }
-    .pourquoi-grid{ grid-template-columns:1fr 1fr; }
-    .devis-inner{ grid-template-columns:1fr; gap:48px; }
-    .footer-grid{ grid-template-columns:1fr 1fr; }
-  }
-  @media (max-width:640px){
-    .container{ padding:0 20px; }
-    .header-inner{ height:64px; }
-    .logo-img{ height:38px; }
-    .header-actions{ gap:10px; }
-    .header-actions .btn{ padding:10px 14px; font-size:11.5px; }
-    .hero{ padding-top:64px; }
-    .hero-stats{ grid-template-columns:1fr 1fr; }
-    .hero-stats div{ border-bottom:1px solid var(--blue-line); }
-    .service-grid{ grid-template-columns:1fr; }
-    .gallery-grid{ grid-template-columns:1fr 1fr; }
-    .pourquoi-grid{ grid-template-columns:1fr; }
-    .form-row{ grid-template-columns:1fr; }
-    .footer-grid{ grid-template-columns:1fr; }
-    .urgence-inner{ padding:40px 0; }
-    .urgence-cta{ width:100%; }
-    .urgence-cta .btn{ width:100%; }
-  }
-
-  /* mobile nav panel */
-  .mobile-nav{
-    display:none;
-    flex-direction:column;
-    background:var(--white);
-    border-bottom:3px solid var(--blue-deep);
-  }
-  .mobile-nav.open{ display:flex; }
-  .mobile-nav a{
-    padding:16px 32px;
-    border-top:1px solid var(--border);
-    font-family:var(--font-display);
-    font-weight:700;
-    font-size:14.5px;
-    color:var(--blue-deep);
-  }
-  .mobile-nav .btn{ margin:16px 32px 20px; }
-
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" as="image" type="image/webp" imagesrcset="images/hero-plombier-sdb-900.webp 900w, images/hero-plombier-sdb.webp 1600w" imagesizes="100vw" fetchpriority="high">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["HVACBusiness", "Plumber"],
+  "@id": "https://dymatec.ch/#entreprise",
+  "name": "Dymatec Sàrl",
+  "url": "https://dymatec.ch/",
+  "logo": "https://dymatec.ch/images/dymatec-logo.png",
+  "image": "https://dymatec.ch/images/og-dymatec.jpg",
+  "description": "Projets neufs et rénovation en chauffage, sanitaire et ventilation pour particuliers et professionnels. Entretien et dépannage.",
+  "telephone": "+41786862714",
+  "email": "info@dymatec.ch",
+  "areaServed": { "@type": "Country", "name": "Suisse" },
+  "knowsLanguage": "fr",
+  "currenciesAccepted": "CHF",
+  "contactPoint": { "@type": "ContactPoint", "telephone": "+41786862714", "email": "info@dymatec.ch", "contactType": "customer service", "areaServed": "CH", "availableLanguage": "French", "hoursAvailable": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" } },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "19:00" }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Installation et rénovation sanitaire" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Installation et entretien de chauffage, pompes à chaleur" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Installation de ventilation" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Dépannage d'urgence 24h/24" } }
+    ]
+  }
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
 
-<!-- ================= HEADER ================= -->
-<header>
-  <div class="container header-inner">
-    <a href="#top" class="logo">
-      <img src="images/dymatec-logo.png" alt="Dymatec - Chauffage, Sanitaire, Ventilation" class="logo-img">
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#haut" aria-label="Dymatec Sàrl, accueil">
+      <img class="logo-w" src="images/dymatec-logo-blanc.png" alt="Dymatec, chauffage, sanitaire, ventilation" width="780" height="178">
+      <img class="logo-c" src="images/dymatec-logo.png" alt="" width="780" height="178">
     </a>
-
-    <nav class="main-nav" aria-label="Navigation principale">
-      <a href="#accueil">Accueil</a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
       <a href="#services">Services</a>
-      <a href="#depannage">Dépannage 24/7</a>
+      <a href="#entreprise">L’entreprise</a>
       <a href="#realisations">Réalisations</a>
-      <a href="#contact">Contact</a>
+      <a href="#devis-form">Devis</a>
+      <a class="nav-tel" href="tel:+41786862714">+41 78 686 27 14</a>
     </nav>
-
-    <div class="header-actions">
-      <a href="tel:+41786862714" class="header-phone">
-        <span>Appel direct</span>
-        +41 78 686 27 14
-      </a>
-      <a href="#devis" class="btn btn-red">Devis gratuit</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
-        <span></span>
-      </button>
-    </div>
-  </div>
-
-  <div class="mobile-nav" id="mobileNav">
-    <a href="#accueil">Accueil</a>
-    <a href="#services">Services</a>
-    <a href="#depannage">Dépannage 24/7</a>
-    <a href="#realisations">Réalisations</a>
-    <a href="#contact">Contact</a>
-    <a href="tel:+41786862714">📞 +41 78 686 27 14</a>
-    <a href="#devis" class="btn btn-red">Devis gratuit</a>
+    <a class="pill pill-line hdr-btn" href="#devis-form">Contact</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><span></span><span></span></button>
   </div>
 </header>
 
-<!-- ================= HERO ================= -->
-<section class="hero" id="accueil" id="top">
-  <div class="container hero-inner">
-    <p class="eyebrow">Sanitaire · Chauffage · Ventilation</p>
-    <h1>Des installations solides, <em>un dépannage sans attendre.</em></h1>
-    <p class="lead">Dymatec vous accompagne dans la conception, l'installation et l'entretien de vos équipements de sanitaire, chauffage et ventilation. Notre équipe d'artisans qualifiés vous garantit un travail soigné, des solutions durables et un service de dépannage disponible 24h/24 et 7j/7 pour répondre à toutes vos urgences.
-      <a href="#devis" class="btn btn-red">Demander un devis gratuit</a>
-      <a href="tel:+41786862714" class="btn btn-outline-white">Appeler maintenant</a>
+<main id="contenu">
+<section class="hero" id="haut" aria-labelledby="t-hero">
+  <picture>
+    <source type="image/webp" srcset="images/hero-plombier-sdb-900.webp 900w, images/hero-plombier-sdb.webp 1600w" sizes="100vw">
+    <img class="hero-bg" src="images/hero-plombier-sdb.jpg" alt="Plombier au travail dans une salle de bain" width="1600" height="1067" fetchpriority="high">
+  </picture>
+  <div class="wrap hero-in">
+    <p class="kick rv">Dymatec Sàrl · Toute la Suisse</p>
+    <h1 id="t-hero" class="rv">Chauffage, sanitaire et ventilation pour vos projets neufs et rénovations</h1>
+    <p class="hero-keys rv">Du premier devis à la mise en service, partout en Suisse.</p>
+    <div class="hero-act rv">
+      <a class="pill pill-red" href="#devis-form">Demander un devis</a>
+      <a class="pill pill-white" href="#services">Nos services</a>
     </div>
   </div>
-  <div class="hero-stats">
-    <div><strong>24/7</strong><span>Dépannage d'urgence</span></div>
-    <div><strong>125+</strong><span>Interventions réalisées</span></div>
-    <div><strong>100%</strong><span>Devis gratuits</span></div>
-  </div>
+  <span class="hero-line" aria-hidden="true"></span>
 </section>
 
-<!-- ================= SERVICES ================= -->
-<section class="services" id="services">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <span class="eyebrow">Nos savoir-faire</span>
-        <h2>Des solutions en sanitaire, chauffage et ventilation</h2>
-      </div>
-      <p>De l'installation à l'entretien, nous intervenons sur l'ensemble de vos équipements techniques, chez les particuliers comme pour les professionnels.</p>
-    </div>
-
-    <div class="service-grid">
-
-      <div class="service-card">
-        <span class="service-num"> </span>
-        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
-          <rect x="8" y="20" width="32" height="16" />
-          <path d="M14 20v-4a6 6 0 0 1 12 0" />
-          <circle cx="30" cy="28" r="2" fill="currentColor" stroke="none"/>
-          <path d="M8 36v3M40 36v3"/>
-        </svg>
-        <h3>Sanitaire </h3>
-        <p>Installation et rénovation complète de vos points d'eau, recherche et réparation de fuites.</p>
-        <ul class="service-list">
-          <li>Salle de bain &amp; WC</li>
-          <li>Recherche de fuite</li>
-          <li>Robinetterie &amp; évacuations</li>
-        </ul>
-        <a href="#devis" class="service-link">Demander un devis</a>
-      </div>
-
-      <div class="service-card">
-        <span class="service-num"> </span>
-        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
-          <rect x="10" y="8" width="28" height="32" />
-          <path d="M16 16v16M24 16v16M32 16v16" />
-          <path d="M16 40v3M32 40v3"/>
-        </svg>
-        <h3>Chauffage</h3>
-        <p>Pompes à chaleur, chauffage au sol et radiateurs : installation, remplacement et maintenance annuelle.</p>
-        <ul class="service-list">
-          <li>Pompe à chaleur</li>
-          <li>Chauffage au sol</li>
-          <li>Radiateurs</li>
-        </ul>
-        <a href="#devis" class="service-link">Demander un devis</a>
-      </div>
-
-      <div class="service-card">
-        <span class="service-num"> </span>
-        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
-          <circle cx="24" cy="24" r="16" />
-          <path d="M24 24 L24 10 A14 14 0 0 1 36 18 Z" fill="currentColor" stroke="none" opacity="0.15"/>
-          <path d="M24 24 L34 30 A14 14 0 0 1 20 37 Z" fill="currentColor" stroke="none" opacity="0.3"/>
-          <circle cx="24" cy="24" r="3" fill="currentColor" stroke="none"/>
-        </svg>
-        <h3>Ventilation</h3>
-        <p>Installation de systèmes de ventilation pour une meilleure qualité de l'air et un intérieur plus sain.</p>
-        <ul class="service-list">
-          <li>Pose de conduits de ventilation</li>
-          <li>Ventilation de salles de bains</li>
-          <li>Qualité de l'air intérieur</li>
-        </ul>
-        <a href="#devis" class="service-link">Demander un devis</a>
-      </div>
-
-    </div>
+<section class="intro wrap" id="entreprise" aria-labelledby="t-intro">
+  <div class="split">
+    <div class="split-l rv"><p class="kick kick-d">L’entreprise</p><h2 id="t-intro">Votre partenaire en technique du bâtiment</h2></div>
+    <p class="split-r rv">Dymatec Sàrl réalise vos installations de chauffage, de sanitaire et de ventilation, en construction neuve comme en rénovation. Un interlocuteur dédié suit votre projet, du devis à la mise en service.</p>
   </div>
-</section>
 
-<!-- ================= DEPANNAGE 24/7 ================= -->
-<section class="urgence" id="depannage">
-  <div class="container urgence-inner">
-    <div class="urgence-text">
-      <span class="urgence-badge">● Astreinte active</span>
-      <h2 style="margin-top:16px;">Une urgence sanitaire ou chauffage ? Nous intervenons 24h/24, 7j/7.</h2>
-      <p>Fuite d'eau, panne de chaudière, canalisation bouchée : notre équipe de dépannage se déplace rapidement, week-ends et jours fériés compris.</p>
+  <div class="why">
+    <div class="duo rv">
+      <img class="duo-a" src="images/chauffage4-nb.jpg" alt="Chaufferie réalisée par Dymatec" width="600" height="600" loading="lazy">
+      <img class="duo-b" src="images/sanitaire9-nb.jpg" alt="Salle d'eau réalisée par Dymatec" width="600" height="600" loading="lazy">
+      <p class="duo-stat"><b data-count="125">125</b><b>+</b><span>interventions</span></p>
     </div>
-    <div class="urgence-cta">
-      <a href="tel:+41786862714" class="btn btn-white">📞 +41 78 686 27 14</a>
-      <small>Ligne d'urgence disponible jour et nuit</small>
-    </div>
-  </div>
-</section>
-
-<!-- ================= REALISATIONS ================= -->
-<section class="realisations" id="realisations">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <span class="eyebrow">Nos réalisations</span>
-        <h2>Des chantiers menés avec rigueur</h2>
-      </div>
-      <p>Un aperçu de nos installations et dépannages récents.</p>
-    </div>
-
-    <div class="gallery-slider">
-      <button class="slider-btn prev" id="galleryPrev" aria-label="Image précédente">&#8249;</button>
-      <div class="gallery-track" id="galleryGrid">
-        <div class="gallery-item"><img src="images/sanitaire1.jpg" alt="Réalisation sanitaire"></div>
-        <div class="gallery-item"><img src="images/sanitaire2.jpg" alt="Réalisation sanitaire"></div>
-        <div class="gallery-item"><img src="images/sanitaire3.jpg" alt="Réalisation sanitaire"></div>
-        <div class="gallery-item"><img src="images/sanitaire4.jpg" alt="Réalisation sanitaire"></div>
-        <div class="gallery-item"><img src="images/sanitaire5.jpg" alt="Réalisation sanitaire"></div>
-        <div class="gallery-item"><img src="images/sanitaire6.jpg" alt="Réalisation sanitaire"></div>
-        <div class="gallery-item"><img src="images/sanitaire7.jpg" alt="Réalisation sanitaire"></div>
-        <div class="gallery-item"><img src="images/sanitaire8.jpg" alt="Réalisation sanitaire"></div>
-        <div class="gallery-item"><img src="images/sanitaire9.jpg" alt="Réalisation sanitaire"></div>
-        <div class="gallery-item"><img src="images/sanitaire10.jpg" alt="Réalisation sanitaire"></div>
-        <div class="gallery-item"><img src="images/chauffage1.jpg" alt="Réalisation chauffage"></div>
-        <div class="gallery-item"><img src="images/chauffage2.jpg" alt="Réalisation chauffage"></div>
-        <div class="gallery-item"><img src="images/chauffage3.jpg" alt="Réalisation chauffage"></div>
-        <div class="gallery-item"><img src="images/chauffage4.jpg" alt="Réalisation chauffage"></div>
-        <div class="gallery-item"><img src="images/chauffage5.jpg" alt="Réalisation chauffage"></div>
-        <div class="gallery-item"><img src="images/chauffage6.jpg" alt="Réalisation chauffage"></div>
-        <div class="gallery-item"><img src="images/ventilation1.jpg" alt="Réalisation ventilation"></div>
-        <div class="gallery-item"><img src="images/ventilation2.jpg" alt="Réalisation ventilation"></div>
-        <div class="gallery-item"><img src="images/ventilation3.jpg" alt="Réalisation ventilation"></div>
-      </div>
-      <button class="slider-btn next" id="galleryNext" aria-label="Image suivante">&#8250;</button>
-    </div>
-  </div>
-</section>
-
-<!-- ================= POURQUOI NOUS ================= -->
-<section class="pourquoi">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <span class="eyebrow">Pourquoi Dymatec</span>
-        <h2>Un travail fiable, sans mauvaise surprise</h2>
-      </div>
-    </div>
-    <div class="pourquoi-grid">
-      <div class="pourquoi-item">
-        <span class="num"></span>
-        <strong>Devis gratuit</strong>
-        <p>Un chiffrage clair et détaillé avant chaque intervention, sans engagement.</p>
-      </div>
-      <div class="pourquoi-item">
-        <span class="num"></span>
-        <strong>Artisans qualifiés</strong>
-        <p>Une équipe formée et certifiée, spécialisée en sanitaire, chauffage et ventilation.</p>
-      </div>
-      <div class="pourquoi-item">
-        <span class="num"></span>
-        <strong>Intervention rapide</strong>
-        <p>Une astreinte 24h/24 et 7j/7 pour les pannes et fuites urgentes.</p>
-      </div>
-      <div class="pourquoi-item">
-        <span class="num"></span>
-        <strong>Travail garanti</strong>
-        <p>Toutes nos installations sont couvertes par une garantie décennale.</p>
+    <div class="feats">
+      <div class="feat rv"><span class="ring"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><div><h3>Devis gratuit et détaillé</h3><p>Vous connaissez le prix avant le début des travaux.</p></div></div>
+      <div class="feat rv"><span class="ring"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><div><h3><a class="h-link" href="construction-neuve-renovation.html">Neuf et rénovation</a></h3><p>Installations complètes ou remise à neuf de l’existant.</p></div></div>
+      <div class="feat rv"><span class="ring"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><h3>Partout en Suisse</h3><p>Maisons, appartements et locaux professionnels.</p></div></div>
+      <div class="feat-act rv">
+        <a class="pill pill-dark" href="tel:+41786862714">Appelez-nous</a>
+        <a class="tel" href="tel:+41786862714"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>+41 78 686 27 14</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= DEVIS / CONTACT ================= -->
-<section class="devis" id="devis">
-  <div class="container devis-inner">
-
-    <div class="devis-info">
-      <span class="eyebrow">Contact</span>
-      <h2>Demandez votre devis gratuit</h2>
-      <p>Décrivez-nous votre besoin, nous revenons vers vous sous 24h ouvrées avec un chiffrage détaillé. Pour les urgences, appelez directement notre ligne 24/7.</p>
-
-      <div class="devis-contact-line">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5c0 8 7 15 15 15l2-4-6-3-2 2c-3-1-5-3-6-6l2-2-3-6-4 2 0 0z"/></svg>
-        <div><strong>+41 78 686 27 14</strong><span>Standard &amp; urgences 24/7</span></div>
-      </div>
-      <div class="devis-contact-line">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14"/><path d="M3 6l9 7 9-7"/></svg>
-        <div><strong>info@dymatec.ch</strong><span>Réponse sous 24h ouvrées</span></div>
-      </div>
-      <div class="devis-contact-line">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.3"/></svg>
-        <div><strong>Zone d'intervention</strong><span>Toute la Suisse</span></div>
-      </div>
+<section class="svc" id="services" aria-labelledby="t-svc">
+  <div class="svc-band">
+    <div class="wrap split split-inv">
+      <div class="split-l rv"><p class="kick">Nos services</p><h2 id="t-svc">Ce que nous faisons pour vous</h2></div>
+      <p class="split-r rv">Quatre métiers, une même exigence : un travail propre, durable et bien expliqué.</p>
     </div>
-
-    <form class="devis-form" id="devisForm" name="demande-devis" method="POST" action="https://formspree.io/f/YOUR_FORM_ID">
-      <h3>Formulaire de demande</h3>
-      <p>Tous les champs marqués * sont obligatoires.</p>
-
-      <input type="hidden" name="_subject" value="Nouvelle demande de devis - Dymatec">
-      <p style="position:absolute; left:-9999px;" aria-hidden="true">
-        <label>Ne pas remplir : <input name="_gotcha" tabindex="-1" autocomplete="off"></label>
-      </p>
-
-      <div class="form-row">
-        <div class="form-field">
-          <label for="nom">Nom *</label>
-          <input type="text" id="nom" name="nom" required>
-        </div>
-        <div class="form-field">
-          <label for="tel">Téléphone *</label>
-          <input type="tel" id="tel" name="tel" required>
-        </div>
+  </div>
+  <div class="wrap">
+    <div class="svc-nav">
+      <div class="svc-tabs" role="tablist" aria-label="Choisir un service">
+        <button type="button" role="tab" aria-selected="true" data-i="0"><b>01</b>Sanitaire</button>
+        <button type="button" role="tab" aria-selected="false" data-i="1"><b>02</b>Chauffage</button>
+        <button type="button" role="tab" aria-selected="false" data-i="2"><b>03</b>Ventilation</button>
+        <button type="button" role="tab" aria-selected="false" data-i="3"><b>04</b>Entretien</button>
       </div>
-
-      <div class="form-field">
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email">
+      <div class="svc-arrows"><button type="button" id="svc-prev" aria-label="Service précédent">‹</button><button type="button" id="svc-next" aria-label="Service suivant">›</button></div>
+    </div>
+  </div>
+  <div class="wrap"><div class="svc-list" id="svc-list">
+    <article class="srow">
+      <div class="srow-img"><img src="images/sanitaire1.jpg" alt="Salle de bain avec baignoire îlot rénovée par Dymatec" width="600" height="600" loading="lazy"><span class="srow-n">01</span></div>
+      <div class="srow-txt">
+        <p class="kick kick-d">Sanitaire</p>
+        <h3>Salles de bain et sanitaires</h3>
+        <p class="srow-p">De la salle de bain complète au remplacement d’un robinet, avec des finitions soignées.</p>
+        <ul class="checks"><li>Rénovation de salles de bain et WC</li><li>Douches à l’italienne, baignoires, meubles vasque</li><li>Robinetterie et évacuations</li><li>Installations complètes pour le neuf</li></ul>
+        <div class="srow-act"><a class="pill pill-dark" href="#devis-form" data-service="sanitaire">Demander un devis</a><a class="txt-link" href="sanitaire.html">En savoir plus</a></div>
       </div>
+    </article>
+    <article class="srow">
+      <div class="srow-img"><img src="images/chauffage2.jpg" alt="Pompe à chaleur extérieure installée par Dymatec" width="600" height="600" loading="lazy"><span class="srow-n">02</span></div>
+      <div class="srow-txt">
+        <p class="kick kick-d">Chauffage</p>
+        <h3>Chauffage et pompes à chaleur</h3>
+        <p class="srow-p">Des installations de chauffage fiables et économes, posées et entretenues par nos soins.</p>
+        <ul class="checks"><li>Pompes à chaleur</li><li>Chauffage au sol et radiateurs</li><li>Chaufferies et eau chaude</li><li>Entretien annuel</li></ul>
+        <div class="srow-act"><a class="pill pill-dark" href="#devis-form" data-service="chauffage">Demander un devis</a><a class="txt-link" href="chauffage.html">En savoir plus</a></div>
+      </div>
+    </article>
+    <article class="srow">
+      <div class="srow-img"><img src="images/ventilation3.jpg" alt="Centrale de traitement d'air installée par Dymatec" width="600" height="600" loading="lazy"><span class="srow-n">03</span></div>
+      <div class="srow-txt">
+        <p class="kick kick-d">Ventilation</p>
+        <h3>Ventilation et qualité de l’air</h3>
+        <p class="srow-p">Un air sain et sans humidité, dans les logements comme dans les locaux professionnels.</p>
+        <ul class="checks"><li>Réseaux et conduits de ventilation</li><li>Centrales de traitement d’air</li><li>Extraction des salles de bain et WC</li></ul>
+        <div class="srow-act"><a class="pill pill-dark" href="#devis-form" data-service="ventilation">Demander un devis</a><a class="txt-link" href="ventilation.html">En savoir plus</a></div>
+      </div>
+    </article>
+    <article class="srow">
+      <div class="srow-img"><img src="images/chauffage1.jpg" alt="Collecteur de chauffage avec circulateurs" width="600" height="600" loading="lazy"><span class="srow-n">04</span></div>
+      <div class="srow-txt">
+        <p class="kick kick-d">Entretien</p>
+        <h3>Entretien et dépannage</h3>
+        <p class="srow-p">Une fois le chantier terminé, nous restons là pour entretenir vos installations et intervenir en cas de panne.</p>
+        <ul class="checks"><li>Entretien du chauffage et de la ventilation</li><li>Réparation de fuites et de pannes</li><li>Intervention rapide, 24h/24</li></ul>
+        <div class="srow-act"><a class="pill pill-dark" href="tel:+41786862714">Appeler le +41 78 686 27 14</a><a class="txt-link" href="entretien-depannage.html">En savoir plus</a></div>
+      </div>
+    </article>
+  </div></div>
+</section>
 
-      <div class="form-field">
-        <label for="service">Type de service *</label>
-        <select id="service" name="service" required>
-          <option value="">Sélectionnez un service</option>
-          <option value="sanitaire">Sanitaire / plomberie</option>
+<section class="teaser" id="realisations" aria-labelledby="t-real">
+  <div class="wrap teaser-in">
+    <div class="rv"><p class="kick">En images</p><h2 id="t-real">Nos réalisations</h2>
+    <p class="teaser-p">Salles de bain, chaufferies, pompes à chaleur et ventilation : découvrez nos chantiers en images.</p></div>
+    <a class="pill pill-red rv" href="realisations.html">Voir nos réalisations</a>
+  </div>
+</section>
+
+<section class="devis" id="devis-form" aria-labelledby="t-devis">
+  <div class="wrap devis-in">
+    <p class="kick kick-d rv">Gratuit et sans engagement</p>
+    <h2 id="t-devis" class="rv">Parlez-nous de votre projet</h2>
+    <p class="devis-sub rv">Quelques lignes suffisent, nous revenons vers vous avec un devis clair. Par téléphone : <a href="tel:+41786862714">+41 78 686 27 14</a></p>
+    <form class="form rv" id="devis" novalidate>
+      <div class="f-row">
+        <input id="f-nom" name="nom" autocomplete="name" placeholder="Nom et prénom *" aria-label="Nom et prénom" required>
+        <input id="f-tel" name="tel" type="tel" autocomplete="tel" placeholder="Téléphone *" aria-label="Téléphone" required>
+      </div>
+      <div class="f-row">
+        <input id="f-email" name="email" type="email" autocomplete="email" placeholder="E-mail" aria-label="E-mail">
+        <select id="f-service" name="service" aria-label="Service" required>
+          <option value="">Service *</option>
+          <option value="sanitaire">Sanitaire</option>
           <option value="chauffage">Chauffage</option>
           <option value="ventilation">Ventilation</option>
-          <option value="depannage">Dépannage urgent</option>
+          <option value="depannage">Dépannage</option>
           <option value="autre">Autre</option>
         </select>
       </div>
-
-      <div class="form-field">
-        <label for="message">Décrivez votre besoin *</label>
-        <textarea id="message" name="message" required></textarea>
-      </div>
-
-      <button type="submit" class="btn btn-red btn-block">Envoyer ma demande</button>
-      <p class="form-note">En envoyant ce formulaire, vous acceptez d'être recontacté par Dymatec au sujet de votre demande.</p>
-      <div class="form-success" id="formSuccess">Merci ! Votre demande a bien été enregistrée. Notre équipe vous recontacte sous 24h ouvrées.</div>
+      <textarea id="f-msg" name="message" placeholder="Votre projet *" aria-label="Votre projet" required></textarea>
+      <div class="hp" aria-hidden="true"><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+      <button class="pill pill-red" type="submit">Envoyer</button>
+      <p class="f-msg" id="f-out" role="status" aria-live="polite"></p>
+      <p class="f-note">Vos données servent uniquement à répondre à votre demande. Elles nous sont transmises par e-mail via le service FormSubmit.</p>
     </form>
-
   </div>
 </section>
 
-<!-- ================= FOOTER ================= -->
-<footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-col">
-        <div class="footer-logo">
-          <img src="images/dymatec-logo.png" alt="Dymatec - Chauffage, Sanitaire, Ventilation" class="footer-logo-img">
-        </div>
-        <p>Entreprise de sanitaire, chauffage et ventilation. Installation, rénovation et dépannage pour particuliers et professionnels.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Navigation</h4>
-        <ul>
-          <li><a href="#accueil">Accueil</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#depannage">Dépannage 24/7</a></li>
-          <li><a href="#realisations">Réalisations</a></li>
-          <li><a href="#devis">Devis gratuit</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="#services">Sanitaire </a></li>
-          <li><a href="#services">Chauffage</a></li>
-          <li><a href="#services">Ventilation</a></li>
-          <li><a href="#depannage">Dépannage d'urgence</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="tel:+41786862714">+41 78 686 27 14</a></li>
-          <li><a href="mailto:info@dymatec.ch">info@dymatec.ch</a></li>
-          <li>Lun–Ven : 8h–19h</li>
-          <li>Urgences : 24h/24, 7j/7</li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 Dymatec. Tous droits réservés.</span>
-      <span class="tag">Devis gratuit &amp; sans engagement</span>
-    </div>
+<section class="values wrap" aria-label="Nos valeurs">
+  <div class="val-box rv"><p class="kick">Nos engagements</p><h2>Pourquoi Dymatec</h2></div>
+  <ul class="val-list">
+    <li class="rv">Un seul contact, du devis à la fin du chantier</li>
+    <li class="rv">Des travaux propres et des finitions soignées</li>
+    <li class="rv">Des chantiers neufs et des rénovations suivis de A à Z</li>
+  </ul>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <img class="ftr-logo" src="images/dymatec-logo-blanc.png" alt="Dymatec" width="780" height="178" loading="lazy">
+    <nav class="ftr-nav" aria-label="Nos services">
+      <a href="construction-neuve-renovation.html">Construction neuve et rénovation</a>
+      <a href="sanitaire.html">Sanitaire</a>
+      <a href="chauffage.html">Chauffage</a>
+      <a href="ventilation.html">Ventilation</a>
+      <a href="entretien-depannage.html">Entretien et dépannage</a>
+      <a href="realisations.html">Réalisations</a>
+    </nav>
+    <address class="ftr-c">
+      <a href="tel:+41786862714">+41 78 686 27 14</a>
+      <a href="mailto:info@dymatec.ch">info@dymatec.ch</a>
+      <span>Lun–Ven 8h–19h · Urgences 24h/24, 7j/7</span>
+      <span>Toute la Suisse</span>
+    </address>
   </div>
+  <div class="wrap ftr-bot"><span>© <span id="yr">2026</span> Dymatec Sàrl</span><a href="#haut">Haut de page ↑</a></div>
 </footer>
 
-<script>
-  // Menu mobile
-  const navToggle = document.getElementById('navToggle');
-  const mobileNav = document.getElementById('mobileNav');
-  navToggle.addEventListener('click', () => {
-    const isOpen = mobileNav.classList.toggle('open');
-    navToggle.setAttribute('aria-expanded', isOpen);
-  });
-  mobileNav.querySelectorAll('a').forEach(a => {
-    a.addEventListener('click', () => {
-      mobileNav.classList.remove('open');
-      navToggle.setAttribute('aria-expanded', false);
-    });
-  });
+<a class="wa" href="https://wa.me/41786862714?text=Bonjour%20Dymatec%2C%20j%E2%80%99aimerais%20un%20renseignement%20pour%20un%20projet." target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.75A12.95 12.95 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3zm0 23.7c-1.98 0-3.92-.53-5.61-1.54l-.4-.24-3.97 1.04 1.06-3.86-.26-.4A10.66 10.66 0 0 1 5.33 16c0-5.9 4.8-10.7 10.71-10.7 5.9 0 10.66 4.8 10.66 10.7 0 5.9-4.77 10.7-10.66 10.7zm5.86-8.01c-.32-.16-1.9-.94-2.2-1.04-.29-.11-.5-.16-.72.16-.21.32-.82 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.5.14-.66.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66 0 1.57 1.15 3.09 1.31 3.3.16.21 2.26 3.45 5.47 4.84.77.33 1.36.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.29-.21-.61-.37z"/></svg>
+  <span>WhatsApp</span>
+</a>
 
-  // Slider galerie réalisations
-  const galleryTrack = document.getElementById('galleryGrid');
-  const galleryPrev = document.getElementById('galleryPrev');
-  const galleryNext = document.getElementById('galleryNext');
-  if(galleryTrack){
-    const scrollStep = () => {
-      const item = galleryTrack.querySelector('.gallery-item');
-      return item ? item.getBoundingClientRect().width + 8 : 300;
-    };
-    galleryNext.addEventListener('click', () => {
-      galleryTrack.scrollBy({ left: scrollStep(), behavior: 'smooth' });
-    });
-    galleryPrev.addEventListener('click', () => {
-      galleryTrack.scrollBy({ left: -scrollStep(), behavior: 'smooth' });
-    });
-    let autoSlide = setInterval(() => {
-      const maxScroll = galleryTrack.scrollWidth - galleryTrack.clientWidth;
-      if(galleryTrack.scrollLeft >= maxScroll - 5){
-        galleryTrack.scrollTo({ left: 0, behavior: 'smooth' });
-      } else {
-        galleryTrack.scrollBy({ left: scrollStep(), behavior: 'smooth' });
-      }
-    }, 3000);
-    galleryTrack.addEventListener('mouseenter', () => clearInterval(autoSlide));
-    galleryTrack.addEventListener('mouseleave', () => {
-      autoSlide = setInterval(() => {
-        const maxScroll = galleryTrack.scrollWidth - galleryTrack.clientWidth;
-        if(galleryTrack.scrollLeft >= maxScroll - 5){
-          galleryTrack.scrollTo({ left: 0, behavior: 'smooth' });
-        } else {
-          galleryTrack.scrollBy({ left: scrollStep(), behavior: 'smooth' });
-        }
-      }, 3000);
-    });
-  }
+<nav class="mbar" id="mbar" aria-label="Actions rapides">
+  <a href="tel:+41786862714"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Appeler</a>
+  <a href="#devis-form">Devis gratuit</a>
+</nav>
 
-  // Formulaire de devis : envoi via Formspree
-  const form = document.getElementById('devisForm');
-  const success = document.getElementById('formSuccess');
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    fetch(form.action, {
-      method: 'POST',
-      headers: { 'Accept': 'application/json' },
-      body: new FormData(form),
-    })
-      .then((response) => {
-        if (response.ok) {
-          success.classList.add('show');
-          form.reset();
-          success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-        } else {
-          throw new Error('Formspree error');
-        }
-      })
-      .catch(() => {
-        alert("Une erreur est survenue lors de l'envoi. Merci de nous appeler directement au +41 78 686 27 14.");
-      });
-  });
-</script>
+<dialog class="lb" id="lb" aria-label="Photo agrandie">
+  <button type="button" class="lb-x" id="lb-x" aria-label="Fermer">✕</button>
+  <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Photo précédente">‹</button>
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Photo suivante">›</button>
+</dialog>
 
+<script src="js/main.js" defer></script>
 </body>
 </html>

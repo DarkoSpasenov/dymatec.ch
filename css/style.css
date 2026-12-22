@@ -1,4 +1,4 @@
-/* Dymatec Sàrl — feuille de style (v9)
+/* Dymatec — feuille de style (v9)
    Blanc dominant, bleu nuit et rouge du logo en accents. Peu de texte, blocs graphiques. */
 :root{
   --ink:#0f1b2b;
@@ -479,3 +479,13 @@ html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:no-preference){.wa{animation:waIn .6s var(--ease) 1.2s both}@keyframes waIn{from{opacity:0;transform:translateY(20px) scale(.8)}}}
 @media (max-width:860px){.wa{width:56px;height:56px;padding:0;justify-content:center;right:16px;bottom:92px}.wa span{display:none}}
 .f-note{font-size:13px;color:var(--mute);margin:10px 0 0;text-align:center}
+
+/* v18 : zone d'intervention et coordonnées (SEO local) */
+.zone-c{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px}
+.zone-c li{display:flex;flex-direction:column;color:var(--ink)}
+.zone-c b{font-size:13px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.zone-c a{color:var(--navy);font-weight:700;text-decoration:none}
+.zone-c a:hover{color:var(--red)}
+.ftr-c strong{font-weight:700}
+.faq-i p a{color:var(--navy);font-weight:700}
+@media (max-width:480px){.zone-c{grid-template-columns:1fr}}

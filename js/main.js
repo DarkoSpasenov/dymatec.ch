@@ -1,4 +1,4 @@
-/* Dymatec Sàrl — interactions (v9) */
+/* Dymatec — interactions (v9) */
 (() => {
   'use strict';
   // Adresse d'envoi du formulaire (Formspree, Web3Forms...). Vide = ouverture du logiciel de messagerie.
